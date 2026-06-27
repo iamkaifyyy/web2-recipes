@@ -1,4 +1,4 @@
-# Bon appétit! 🍳✨
+# Bon appétit!
 > A premium, interactive multi-page recipe website showcasing delicious cuisines from all around the globe. Developed by the **Algo Pirates** team.
 
 ---
@@ -61,5 +61,4 @@ Since this is a fully static website, it does not require any build tools or com
 ## 👥 Contributors (Algo Pirates)
 
 *   **Mohd Kaif** (Co-Founder)
-*   **Ayush Soni** (Co-Founder)
-*   **Varun Singh** (Co-Founder)
+
