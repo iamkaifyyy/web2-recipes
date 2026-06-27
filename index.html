@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bon appétit! - Culinary Dashboard</title>
+    <link rel="stylesheet" href="webpage.css">
+    <!-- Google Fonts for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Small styling overrides to make the homepage UI spectacular */
+        .hero-section {
+            padding: 60px 20px 20px 20px;
+            background: radial-gradient(circle at 50% 50%, rgba(200, 107, 50, 0.04) 0%, transparent 70%);
+        }
+        .hero-section h2 {
+            font-size: 2.8rem;
+            margin-bottom: 5px;
+        }
+        .hero-section p {
+            font-size: 1.3rem;
+            color: #6e6560;
+            font-weight: 300;
+            margin-bottom: 30px;
+        }
+        .recipes-section {
+            padding-top: 10px;
+            padding-bottom: 60px;
+        }
+        .view-all-link {
+            transition: color 0.3s, transform 0.3s;
+        }
+        .view-all-link:hover {
+            color: #2b221e;
+            transform: translateX(3px);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Sliding Menu Bar -->
+    <div id="menu-bar" class="menu-bar">
+        <button id="close-btn" class="close-btn">&times;</button>
+        <h2>Main Menu</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+        <h2>Cuisines</h2>
+        <ul>
+            <li><a href="indian.html">Indian Cuisine</a></li>
+            <li><a href="italian.html">Italian Cuisine</a></li>
+            <li><a href="arabic.html">Middle Eastern</a></li>
+            <li><a href="japanese.html">Japanese Cuisine</a></li>
+            <li><a href="korean.html">Korean Cuisine</a></li>
+            <li><a href="mexican.html">Mexican Cuisine</a></li>
+            <li><a href="thai.html">Thai Cuisine</a></li>
+            <li><a href="european.html">European Cuisine</a></li>
+            <li><a href="amerrican.html">American Cuisine</a></li>
+        </ul>
+    </div>
+
+    <header>
+        <nav>
+            <button id="menu-toggle" class="menu-toggle">☰</button>
+            <div class="title">
+                <h1>Bon appétit!</h1>
+                <h4>by Algo Pirates</h4>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero/Search Greeting -->
+        <section class="hero-section">
+            <h2>Welcome back, Chef!</h2>
+            <p>What are we cooking today?</p>
+            <div class="search-container">
+                <input type="text" id="recipe-search" class="search-box" placeholder="Search recipes, ingredients, or cuisines...">
+                <button class="search-button" id="search-btn">Search</button>
+            </div>
+        </section>
+
+        <!-- Highlights Grid (Quick Dashboard Access) -->
+        <section class="recipes-section" style="padding-bottom: 20px;">
+            <div class="dashboard-highlights">
+                <div class="highlight-card" onclick="location.href='biryani.html'">
+                    <div class="highlight-icon">⭐</div>
+                    <div class="highlight-info">
+                        <p>Featured</p>
+                        <h3>Chicken Biryani</h3>
+                    </div>
+                </div>
+                <div class="highlight-card" onclick="location.href='pizza.html'">
+                    <div class="highlight-icon">🔥</div>
+                    <div class="highlight-info">
+                        <p>Trending</p>
+                        <h3>Pizza Margherita</h3>
+                    </div>
+                </div>
+                <div class="highlight-card" onclick="location.href='falafel.html'">
+                    <div class="highlight-icon">🍽️</div>
+                    <div class="highlight-info">
+                        <p>Chef's Pick</p>
+                        <h3>Crispy Falafel</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cuisine Explorer Hub (Dashboard Categories) -->
+        <section class="cuisine-explorer-section">
+            <div class="section-header">
+                <h2>Explore Cuisines</h2>
+                <a href="#" class="view-all-link" id="view-all-cuisines">View all cuisines &rarr;</a>
+            </div>
+            <div class="cuisine-row">
+                <div class="cuisine-circle-card" onclick="location.href='indian.html'">
+                    <div class="cuisine-circle-wrapper">
+                        <img src="biryani.jpg" alt="Indian Cuisine">
+                    </div>
+                    <h4>Indian</h4>
+                    <span class="recipe-count-badge">7 Recipes</span>
+                </div>
+                <div class="cuisine-circle-card" onclick="location.href='italian.html'">
+                    <div class="cuisine-circle-wrapper">
+                        <img src="pizza.jpg" alt="Italian Cuisine">
+                    </div>
+                    <h4>Italian</h4>
+                    <span class="recipe-count-badge">4 Recipes</span>
+                </div>
+                <div class="cuisine-circle-card" onclick="location.href='arabic.html'">
+                    <div class="cuisine-circle-wrapper">
+                        <img src="falafel.jpg" alt="Middle Eastern Cuisine">
+                    </div>
+                    <h4>Middle Eastern</h4>
+                    <span class="recipe-count-badge">4 Recipes</span>
+                </div>
+                <div class="cuisine-circle-card" onclick="location.href='japanese.html'">
+                    <div class="cuisine-circle-wrapper">
+                        <img src="Paneer-Tikka.webp" style="filter: brightness(0.9);" alt="East Asian Cuisine">
+                    </div>
+                    <h4>East Asian</h4>
+                    <span class="recipe-count-badge">2 Cuisines</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Recipes Grid with live interactive filters -->
+        <section class="recipes-section">
+            <div class="section-header">
+                <h2>Latest Recipes</h2>
+                <div class="categories-filter" style="margin-bottom: 0;">
+                    <button class="category-btn active" data-category="all">All</button>
+                    <button class="category-btn" data-category="indian">Indian</button>
+                    <button class="category-btn" data-category="italian">Italian</button>
+                    <button class="category-btn" data-category="middle-eastern">Middle Eastern</button>
+                </div>
+            </div>
+
+            <div class="recipes-grid" id="recipes-grid">
+                <!-- Indian Recipes -->
+                <div class="recipe-card" data-category="indian" data-name="biryani">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Indian</span>
+                        <img src="biryani.jpg" alt="Biryani">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Biryani</h3>
+                        <p>Fragrant basmati rice layered with juicy marinated chicken, fresh coriander, and traditional spices, slow-steamed to perfection.</p>
+                        <button onclick="location.href='biryani.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="indian" data-name="butter chicken">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Indian</span>
+                        <img src="butterchicken.jpeg" alt="Butter Chicken">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Butter Chicken</h3>
+                        <p>Tender grilled tandoori chicken cooked in a rich, creamy, and velvety tomato-butter sauce, seasoned with fragrant herbs.</p>
+                        <button onclick="location.href='butterchicken.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="indian" data-name="paneer tikka">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Indian</span>
+                        <img src="Paneer-Tikka.webp" alt="Paneer Tikka">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Paneer Tikka</h3>
+                        <p>Paneer cottage cheese marinated in spiced yogurt and grilled alongside bell peppers and onions to a charred finish.</p>
+                        <button onclick="location.href='paneertikka.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="indian" data-name="masala dosa">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Indian</span>
+                        <img src="masaladosa.jpg" alt="Masala Dosa">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Masala Dosa</h3>
+                        <p>Crispy rice crepe stuffed with a savory, lightly spiced potato mixture, served with fresh coconut chutney.</p>
+                        <button onclick="location.href='masaladosa.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <!-- Italian Recipes -->
+                <div class="recipe-card" data-category="italian" data-name="pizza margherita">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Italian</span>
+                        <img src="pizza.jpg" alt="Pizza Margherita">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Pizza Margherita</h3>
+                        <p>Classic Neapolitan thin-crust pizza topped with simple sweet tomato sauce, fresh mozzarella cheese slices, and basil.</p>
+                        <button onclick="location.href='pizza.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="italian" data-name="risotto">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Italian</span>
+                        <img src="risotto.avif" alt="Risotto">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Wild Mushroom Risotto</h3>
+                        <p>Rich and creamy Italian risotto cooked slowly with vegetable broth, mixed wild mushrooms, and parmesan cheese.</p>
+                        <button onclick="location.href='risotto.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="italian" data-name="gnocchi">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Italian</span>
+                        <img src="gnochi.jpg" alt="Gnocchi">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Potato Gnocchi</h3>
+                        <p>Soft, pillowy potato dumplings tossed in a fragrant, fresh basil pesto sauce and garnished with grated cheese.</p>
+                        <button onclick="location.href='gnocchi.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="italian" data-name="focaccia">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Italian</span>
+                        <img src="focaaoca.jpeg" alt="Focaccia">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Focaccia Bread</h3>
+                        <p>Soft and dimpled Italian flatbread baked with a generous drizzle of olive oil, sea salt, rosemary, and tomatoes.</p>
+                        <button onclick="location.href='focaccia.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <!-- Middle Eastern -->
+                <div class="recipe-card" data-category="middle-eastern" data-name="falafel">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Middle Eastern</span>
+                        <img src="falafel.jpg" alt="Falafel">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Crispy Falafel</h3>
+                        <p>Deep-fried golden fritters crafted from ground spiced chickpeas, fresh parsley, and coriander, served with tahini.</p>
+                        <button onclick="location.href='falafel.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="middle-eastern" data-name="baba ganoush">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Middle Eastern</span>
+                        <img src="babaghanosh.jpg" alt="Baba Ganoush">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Baba Ganoush</h3>
+                        <p>A silky, smoky roasted eggplant dip blended with creamy tahini, garlic, olive oil, and fresh lemon juice.</p>
+                        <button onclick="location.href='babaghanoush.html'">View Recipe</button>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="middle-eastern" data-name="baklava">
+                    <div class="recipe-card-img-wrapper">
+                        <span class="recipe-badge">Middle Eastern</span>
+                        <img src="baklava.jpg" alt="Baklava">
+                    </div>
+                    <div class="recipe-card-content">
+                        <h3>Baklava Pastry</h3>
+                        <p>Rich, sweet dessert pastry made of layers of crispy phyllo dough, chopped nuts, and sweet syrup coating.</p>
+                        <button onclick="location.href='baklava.html'">View Recipe</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Algo Pirates. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cuisinesLink = document.getElementById('view-all-cuisines');
+            const menuToggle = document.getElementById('menu-toggle');
+            if (cuisinesLink && menuToggle) {
+                cuisinesLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    menuToggle.click(); // Trigger sidebar menu to slide out showing Cuisines
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
